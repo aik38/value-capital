@@ -9,7 +9,7 @@
     {
       "indexable": true,
       "path": "ma-news",
-      "sha256": "ca5b392566a175a824cb9bbcc869549f96e22cadcd2d6169dfef3dd7d577b914"
+      "sha256": "6293879b60e0763cd8419dfc0eabb5649d21e6f90f7dae2ec2d719c8f494cc22"
     },
     {
       "indexable": true,
@@ -33,6 +33,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-042cdab517a48217",
+      "sha256": "8891108179d7aaae823cb2f122020d143eaa3207910100565cc031b7775615fa"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-0472dc84e8960d2e",
       "sha256": "9414c4ab3bb59eb72ebbe2736a4025b1c9ca5cd5f2100e9d66acf9a0f4561e17"
     },
@@ -43,13 +48,33 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-062de6a45db9f24c",
+      "sha256": "7859e53ac2e69a0f95a384b7140668cfbbf761019b5a7fb5bafcfe95192ccb25"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-0792ce64167ba771",
+      "sha256": "4f1776d9378b6ef08906f44479035e2dcd5b88dd2dfdccfbc00b82da3ea54c66"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-080bac1d92f4bab4",
       "sha256": "42530e8bba323845af7e0e715e76cc3099b1f062f126d642eea5e6df59d39336"
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-0864c1f55ee6ab24",
+      "sha256": "fb2db8bf858bb6558fd74b78dd60f002f797d003c1ed4d0977254b53e54575f4"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-08faf654b1e94b89",
       "sha256": "29f35e1dbfbbfedaceaa4072c7db0a7edc0467432f28c70af2333bb5239293df"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-0b07540bc319afae",
+      "sha256": "153afc2fdffdee7e5235180a9f65fe5dec56b6f12364e30322180a55b0dd7a63"
     },
     {
       "indexable": true,
@@ -63,13 +88,33 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-0d4434fdcdf89039",
+      "sha256": "db6cf1834b8e69ddbc3a02ff7b833e59a592659325e0383086b941c9499993c5"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-0fe10433dba5144e",
       "sha256": "99fe5056216d0939a1a82847d9abc114ac4d83e33d038cc9389fe83c0c5c65f7"
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-10f2d54fb36046b6",
+      "sha256": "f49db932969fa19a61961d40d22852207cdad23ccfa10e1e003bd72f8c4f87bd"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-122492c02da66d22",
+      "sha256": "d6d4862f303d7c00a8dc3b61b51171f0670e53a34b75e0abc1774728c6277b2e"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-1311f23ee231d768",
       "sha256": "eab9c21e1ddf45a5fe3048acc4f05299cc9a686853dc5cbb26904be3d464401b"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-1373f31422d789b3",
+      "sha256": "dc044beebbcbacf72fdcb0d1de01642348ec7e63aff8dbd2ecabd9afac134c4d"
     },
     {
       "indexable": true,
@@ -88,8 +133,28 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-1630b14a9666c5a2",
+      "sha256": "6ff2eacfe51387eb42adc106e63f59474cba9662bc3b4c65e552922bd950c965"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-17736304d031c421",
+      "sha256": "837e233b91853ee489a20b2fb5e6e9c839d0b83fe2b92a6c19afbc62865e44c5"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-179f6c477b3a1008",
       "sha256": "b5791b67e4fffad4ff9d38784f8d3d62083e990830c7e9736f613d7172e4574b"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-19030833a29fa7b9",
+      "sha256": "f671e3b947a9c1f99204bd04a7812f048ae5e7e6794339cca51f61f76921a053"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-1990fa38a10611a7",
+      "sha256": "c3a398e5cc902a6e13e318074db8af512fbbaa045048c34a588b74acc67157e6"
     },
     {
       "indexable": true,
@@ -110,6 +175,16 @@
       "indexable": true,
       "path": "ma-news/2026/vc-1ae2071a4c1fd92c",
       "sha256": "b843bda0456e01e8d7a637f513e6879bc11c55855ba9720240335641a2d97b70"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-1b0a50fcdec2c7e6",
+      "sha256": "f0cb28d0e031efc698fb835763c0adfd13bf62cc62a95f952c8e605d21bc2674"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-1bd012f3dbe3beab",
+      "sha256": "f91087ba1e2c5b8ace351fd0e545fbecf118f3c0fb0838202773de3c73685929"
     },
     {
       "indexable": true,
@@ -153,6 +228,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-21a1293a4e19295b",
+      "sha256": "e383769b64950ba770b800832904dc3aa864f9135d846c5d9f9f4682c7ae1339"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-2202c4fd26b0c7a6",
       "sha256": "03b38754630d9ecb3d328edf4629747039399d85019388a0dded35ca0f4ed709"
     },
@@ -188,6 +268,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-29c5dd691da069ab",
+      "sha256": "eebc30b2f1360de963a92512214a7fd39812ebc7212b05637397f01f7641c14a"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-2ad7302a7a1aa9c6",
       "sha256": "3678c67cb895834a0737875802f15e7ebbf1df4049cc46e2f6fb22642a58c359"
     },
@@ -218,6 +303,16 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-2f477a031ec1b888",
+      "sha256": "8dd213ed24a84e2d1f7317f31ef0c3058f7f373e2835ca569e5385da245e6502"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-2fe5e7a62ec1ceca",
+      "sha256": "99073fc7cf601bffcc542faa2cf3e9b572ffad5927748041520940972a488864"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-30af9a6cf243af65",
       "sha256": "187fde0c7424bd5b20414ef3499fb9f43c54d6d176b66c81f2695b7c80dd8b10"
     },
@@ -243,6 +338,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-386d2f595b68d805",
+      "sha256": "14407003cebb36408d1a4092c07261e38835d30854d827d24e123da402a08f9a"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-38a7edaa97630fbd",
       "sha256": "3d07083340ef221db62e1f0bf4484ab2a3ab423c5139e067d43f9b7af0cddaed"
     },
@@ -255,6 +355,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-3b4a13501a7438cb",
       "sha256": "f8f5546342588a740b3e82dd116dcbf52ff2fbdfc0fb5d0a4cb47c320d46717d"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-3cb7157f15e003fc",
+      "sha256": "534850a8a922b1e15c5db61adb261a72541b3273825e88e4fe84d3cb22f60129"
     },
     {
       "indexable": true,
@@ -273,6 +378,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-3ee3a5e17ce09db5",
+      "sha256": "ed41ca627625992055556f76c015195ef19fc92c46b428e8d47f76e661df60da"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-3fc6ce2c388171bb",
       "sha256": "8c1fcaf99856b639823a6a7b5940c31425bcac3f83a0427136bbdf427d8a6508"
     },
@@ -280,6 +390,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-404e143d692eea7b",
       "sha256": "3beec1b923054b2fd1ed52be893d0dce75a61058c983e2a7d92fda4b3bf89a0d"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-417f1742265bb80c",
+      "sha256": "3b00fea77600ef20da8b24f1f0bbab11a939726544dfb121a31d41cebdd5856f"
     },
     {
       "indexable": true,
@@ -298,6 +413,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-46cb30db0be86c2d",
+      "sha256": "eb707297c2be2240bf29390f56f404b1813deb716b105a7c3aaee8a92de6e227"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-47007d7df267cdfa",
       "sha256": "1acdb9f10b296915e794583a99973eb4bb6b7366d2ae26694f8ad058d3b82442"
     },
@@ -310,6 +430,21 @@
       "indexable": true,
       "path": "ma-news/2026/vc-4a645e79f6af0fea",
       "sha256": "03d6f9c6a3340efd56a1ed5bc7a830cabed5ce8dbb45afa9b598528f307d0af8"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-4af25947f5433edd",
+      "sha256": "d0d30926652bd972f662a6384a4e10d8d7ee706641cb30c97c0694e94fa534c3"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-4b6f34e1a30ca629",
+      "sha256": "2bfca161bb0c96fc889a13c0ce64fbef3f07ca4e4d4991e60e99f29f5870583a"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-4bd7ce193071065c",
+      "sha256": "99a0ef97b25de014d187303d31646ab66f8a0a46c6ea2373c60f10762dd2449e"
     },
     {
       "indexable": true,
@@ -328,6 +463,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-4dd262f4d6f1fcf8",
+      "sha256": "3967b1bfee7f3965fd0d4eb2f206761b2dca7e25d015aaee304efd0bdb747ab7"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-4e39cc5fe5ceb00e",
       "sha256": "6dd1b1b5dc2052053f3c4a0fce2c3b6c25e1bc1f32b2b5893dcd4c6f5217bbe0"
     },
@@ -343,6 +483,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-506ea374d1521579",
+      "sha256": "9476fdb9482b44d877fdfa0f32569e569d0960d300bd34cf3c3fdf8341da2b50"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-50b29f4ce5687a17",
       "sha256": "41f9438f494b69a06eec8307e25271968b4856ad1e75a2887ae7069c18a67eb8"
     },
@@ -350,6 +495,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-51d5918dbebcf0d5",
       "sha256": "0eff22207d1d2b94338bf0da6e482441205c71f8cd1555bebb231607104008dc"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-520e9f8d42fac701",
+      "sha256": "bc940494318e26934ccacce2f5e3d252dc5bc40572ff41ac71b33a5d82a5edf8"
     },
     {
       "indexable": true,
@@ -373,6 +523,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-55425528e74aa76b",
+      "sha256": "31d13d64eafdcd16b847136e9e1b44352eb6ba77927606b9e16edc5c99cec3fb"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-561e2f6cfb3f1b32",
       "sha256": "2434bb14fd1093823aa9b882ced8eedd48766ea1fa802efc87917e16b53a67db"
     },
@@ -393,8 +548,28 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-5ac030688113a6ae",
+      "sha256": "8c584866a0988cbaa557fa628df3836395545287cf02752090d0575a54097684"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-5c0b86cbdc7feae5",
+      "sha256": "c28a3c03c0626ef97d2a6bfd00f96594d02b3ecf25a69a974a7df2a3d4ddd5ae"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-5cd66bcd08a29a62",
       "sha256": "e519ab827f341cfc804db1790c1b74163487b85e10a75fff6552a5808d529be9"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-5ee89cf3d49e7f44",
+      "sha256": "c99a2df521c1b46c0b3b7a908a4f90b23ddfe2d18d2b2fa1e4328c7120b960fc"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-5f6daca3829d904b",
+      "sha256": "28a780d09e0c1d2ec9d9b6ce613a24a27cf858176b7ae424d4c3481c5896100c"
     },
     {
       "indexable": true,
@@ -413,8 +588,23 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-62d6c87227e95f64",
+      "sha256": "1e0d1171b265df7550b640e6825c6e7696661ee0604d41718b985d9e92f19a78"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-63f2229560a0f686",
       "sha256": "fd5ee3a0c2dae0ac59d0911cb265ea11ad3d66e43b6913293833182a80bff9df"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-646821e1c018733a",
+      "sha256": "611809fd48f6660633edfafabaa23f8a44d9b5b8d95e702e20e9243492d71695"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-652c91898185e630",
+      "sha256": "1a1d90643217ff13e52c62fbfedbceaf51c76c23215ed1dbff50b26653a4b103"
     },
     {
       "indexable": true,
@@ -423,8 +613,18 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-6835507653b69068",
+      "sha256": "9c06c204634afd8f0472b5212a2517f5adb0fe9b4e9897679e1bae6ee2153f22"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-695b60cf305ae46f",
       "sha256": "1674d9fb66ca5c764a47c500f32f1a7d6c67a8d2774250942e7c5bcb5da6a0b0"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-696e94f6b4629b1c",
+      "sha256": "100b1b43a1b12fc59ad6eec5f53624ee61f1cbc0306ae2f867b798cb7b7085bf"
     },
     {
       "indexable": true,
@@ -438,6 +638,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-6c92e71613dfc557",
+      "sha256": "afcac489f164610bfa0674d9ef067b092ab01891ad081262431c429995b9ff6e"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-6d75132666f5d576",
       "sha256": "a571e98df24b38db7a4f1bb594db67cefa0b25a10d3df208832991058ea58a15"
     },
@@ -445,6 +650,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-6dda95ed9df89bbd",
       "sha256": "4f3a6c215159694d6ce777d402cec9c8bd888f3822a2fd2913490dc92a43b0bd"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-6f8aa97b250ea334",
+      "sha256": "3b8a9f7b6e8f48878b488f88ff1d8a2c22990c0039971f707e6d11679405172e"
     },
     {
       "indexable": true,
@@ -468,8 +678,18 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-718ef7b2e042d641",
+      "sha256": "92ec1b88c3a3078962dcc126c15f076b77ce73f6d21e7ab5312b7143592a0b18"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-7333ce7ed24113ee",
       "sha256": "0b3224ecc61c803e81cbdbff1c53b5c2ac881da39ee958dc964bd1d7c5708b93"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-7348d3aa34ade1d0",
+      "sha256": "2ab128e54abec09f2f8f5267b52eb646594d29edd2489ef299f381b7352872e3"
     },
     {
       "indexable": true,
@@ -503,6 +723,16 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-7b381d5ab6d1efc2",
+      "sha256": "619964c54a4141b3446cdcab02644e4052286089efdcfa3e018559477c62afc2"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-7c479cef977d96eb",
+      "sha256": "088dc84a8386849133406ec6fdab2ae12c017c2e9d58b0340ac8e87a7f790f72"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-7d61b73b6433d9ec",
       "sha256": "45b956c5533236e3eca4229ae5f78fd7da3ba4b548f58f4d44afb92d321d8874"
     },
@@ -525,6 +755,16 @@
       "indexable": true,
       "path": "ma-news/2026/vc-7ffa997f3b9eea4e",
       "sha256": "6786eed1c1d35346127d0742d7333d7fbc433ddd01deda7077e5d63d7c8b9d39"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-82846e23adc3adab",
+      "sha256": "fa8fe2e9965ca1839676ebb4191fa07bdb9f17fff90fb812d88309b3b583a924"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-830507dcd13054ae",
+      "sha256": "966624c4e5fb4d0a08c0e6ddff761aae88a6ec4b242dfa19bc655b0f78332beb"
     },
     {
       "indexable": true,
@@ -583,6 +823,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-91579a31780f3bbd",
+      "sha256": "c28c5c3a12df6a620a1d5ab8ecfc4df46255ff90ca2f1edbd8383e58a1d8bdbc"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-9202b0d56055ef0c",
       "sha256": "e7cc1a041a04d47962c98dc964e447f002d46ea117992fe6b7d54e727fb01d1d"
     },
@@ -605,6 +850,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-96df4a864cd676c5",
       "sha256": "faf534648835251c15fba3d9a700055d383ad3cc087aaca2f6f59a10e55dad09"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-9714d691c30179dd",
+      "sha256": "3de827cc0d6d677abf4c0e5aec1c02efa72a035a6ac8c9701404cc7acd9d566a"
     },
     {
       "indexable": true,
@@ -633,6 +883,16 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-9ed9b585d665990c",
+      "sha256": "6e8c7c622a625aade1b4a7ed720d258636011fa2a02ac6c04bc0b8709d6acd22"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-9eea42b8cad00038",
+      "sha256": "af5d7669570a8f2cccceeb3f5dcfe8a6fcc0a376c6a82a64ab6621e1f72f7c42"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-9ef715a0ba8d510a",
       "sha256": "8fcc6ce640f36ad9770daebfce24473b9021021abec924dda3f3a0eae60dbb21"
     },
@@ -640,6 +900,16 @@
       "indexable": true,
       "path": "ma-news/2026/vc-9effb8ea2e5d60d2",
       "sha256": "0cac2cbbb7748f8a412a2d60452ed50fe3c127a734b1c48da82c8efd4823314c"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-a02ca1dd3ce3c354",
+      "sha256": "98776e69bfd34bb3ba7dd4905d02669275864dbf6087afd8df653f76de44a461"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-a0322f28702a7462",
+      "sha256": "bb777223f749f5f3a4cbae01500a7653dd69cdaf9f6c1e4747cdd174d6491d6b"
     },
     {
       "indexable": true,
@@ -678,8 +948,28 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-a5d82d943099644f",
+      "sha256": "ff0ea11bf9c719dc3923190ab47f406d99a2b955a20734e84186e4fa19c0acee"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-a649b2409cacc2e5",
       "sha256": "504d1fa8091bc1ab90ef9437af80711188c5c0b877cb1a9bf1184171e90d290e"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-a6b7b3aca1c5db83",
+      "sha256": "0d3cf333e2286f7c92cca9796e702953bde950ab5edc128d94569f18a4936b36"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-a92478448c98cf70",
+      "sha256": "b8d4856443be63057415bc8ecdb2b7da756cad1064c796a15c35bedb7d587be0"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-a93c28f165e5e6a2",
+      "sha256": "a754c469708d41c39a4b5682f4527705ab9f87ece44e7a058c08e63bbfcfd293"
     },
     {
       "indexable": true,
@@ -695,6 +985,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-ab3d06a90d449cf4",
       "sha256": "65534b47e65d5f68c7906f769210f006686f34000b6f9ed2297fa25a7c9fbab3"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-ac1f2f7b7040d414",
+      "sha256": "c810fa7c3e25372386048b5bf632bed5542f1824d2e48383b4c22edf87646dcf"
     },
     {
       "indexable": true,
@@ -748,6 +1043,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-b51ceb5e7ed4e1e2",
+      "sha256": "783d129eee6c8d31805200fd9dc2de77d8e8d3f5c527295cf91b7d0cacc6e547"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-b525c048ac49750f",
       "sha256": "623d284c13cf52962a3c3ca6c738383b03543bbe39b0a4d1a176daa34edb772a"
     },
@@ -783,8 +1083,18 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-b927017dd6c7586a",
+      "sha256": "78ab356be543fa2f43f2e808cb758a6d13543e227b8ee8a068dcaa168e07aee1"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-b9b43816a325ccf7",
       "sha256": "3dbbfed3b9846d3ff06e338bc9725923e4606be264c58762eedf6a74adca1cda"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-b9ca50d31c784f70",
+      "sha256": "dc0b547b1688ce93ef313105eb3c7e9e0ce1d4892d4f231ded9823d5ab28c13a"
     },
     {
       "indexable": true,
@@ -828,8 +1138,18 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-c0062f2bdd83294d",
+      "sha256": "d2ac15d1570268b72ec82a3e9853099d293fb3452ad605311d9e186ccad9a70b"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-c0d90c75eb3b4fc2",
       "sha256": "88778d78b4beeac340d341fdb96254b854617fd63bc8d961cc15712ba3f8aa3e"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-c1db8d5ecdaaba21",
+      "sha256": "ab01420664dce9d2dd6dc95b5d39f91f93ec4715a726c8e9596381c33ca1bdb6"
     },
     {
       "indexable": true,
@@ -868,6 +1188,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-c4d2778e13d6312e",
+      "sha256": "a019e40ca7c96609eed2e44bf5ba3f553dc34de1eca1134d419106d26b4471f0"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-c598cdbd6a060901",
       "sha256": "46c8a9f401d978bc2deafc6bb1dd021db9cb9eaab2419dae8bb9cb7752814081"
     },
@@ -880,6 +1205,16 @@
       "indexable": true,
       "path": "ma-news/2026/vc-c75694e0894f9229",
       "sha256": "69b5f24f7a511426e12764acd746b51cf56295f03a885b050d53eeea08256742"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-cb0440fa7b00e112",
+      "sha256": "8edd078d7a8d784f6cb20273d7c2c63c251303ef5e24d1c96f794e85f46905d3"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-cd038e9a1919615a",
+      "sha256": "5f906747ecadc5a15577d85f1d18d578915c435c6a3362d914d3390397710d94"
     },
     {
       "indexable": true,
@@ -903,6 +1238,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-d28985f0ef761ab9",
+      "sha256": "6a168e2b647173aacd3d4fc17cb0c149e0fdafab7aec7724afc28f10a15a07ad"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-d4e922044a1dd09c",
       "sha256": "90f0ffbbf6f1a1c91f8fcb1960723cac6b975c0b768285e3907e85313e03cee6"
     },
@@ -913,8 +1253,23 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-d87bc2bb53417a32",
+      "sha256": "3a06e4b2342a6686f59b9d8352031e52893f34481effb89aab33f1264eac4225"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-d915bbe37c3f7067",
       "sha256": "c94e29f52f17dfd7223d9afe0dc781dd46bc05402fd89f5cbacae6e05b87164d"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-d98ae9277e1edf08",
+      "sha256": "902d5f689c6dab89b3e65a480eeedba38580b072a0e2b36634a2f0d95899541c"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-d9c7e33acc620991",
+      "sha256": "c53f220881e59604d3a1ec224eb4d43eaab9f372b98e2d0460d01d9531d4b0be"
     },
     {
       "indexable": true,
@@ -938,6 +1293,16 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-dc4434453467032b",
+      "sha256": "df8237247e463c6c4d9dd6619134b94d489f228b770ab0da27e12aba4d1f75f6"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-dc80f82dd3e9eaea",
+      "sha256": "81551cdd63a8be2c9d04c2a19a99711ff411002fdadd55f9d131af7e7ac38d84"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-de19eaae52a70c95",
       "sha256": "2a580be2c3ec7deee0efab8890705c3502bb6043a728d23ef8627be9b5e87c85"
     },
@@ -953,6 +1318,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-df0bd4fcf1cf0fb3",
+      "sha256": "681088e509515928daea6ccbd6ab02e48bf8bee8c7d6b63c402933df841aa824"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-df9b8a93a879dbae",
       "sha256": "8fb54518cd7379ace1f762b017e279451057e344e6bdb3ea9e9b08b5c3b02b01"
     },
@@ -960,6 +1330,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-e0d7ac1340294788",
       "sha256": "375c4372ff3b6cb59fbc308fa40db56743422fff23a546cdccc227de47e2a00d"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-e10b4805875389f5",
+      "sha256": "03f302bcb050f75d9045432a4c31308644391535f983689d15623b2d59c3c34b"
     },
     {
       "indexable": true,
@@ -973,8 +1348,28 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-e384cf80b54641af",
+      "sha256": "6ebdb8ccbc4ac5c666bdc063c4dc931c46bf85fc277acbe5b615e90acf7fd7ea"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-e3a3da09447a0c23",
       "sha256": "2b15fcdc9a70ace53ae925dd9f357651a16b004ecb85d0dbdafafb79e85ce214"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-e485231b17a81078",
+      "sha256": "30cab86318a2ca5bb2e04c811f5be568564649f4a293e6519023870e5ac9c736"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-e4a71b709689e570",
+      "sha256": "23a98c869b9f87ebb2a94f74e50b645f6c54b6d1ab3b28ae8ebd9bf6a3c0832c"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-e535e7359b43647f",
+      "sha256": "4e4dfd39e2016622a41fc6819b384e8177a8c4a5136b734ab20f65ce873fba48"
     },
     {
       "indexable": true,
@@ -998,6 +1393,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-e9ceb98ed670659f",
+      "sha256": "6ba545fe01b69aec25d09426002bd2a19254380c55e3ec4f89ac831a02e70d16"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-ea7f3325c7f8b36c",
       "sha256": "1853da56d46429a42063fe161721dd82c59aae61ab95335a44157d2ebaa5ff5d"
     },
@@ -1005,6 +1405,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-eab08d2a4c808785",
       "sha256": "95aa8bd5e706aa578e50c8748247ccaea15fc0190ec4badfeea566db67ba2f57"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-eadee4e1eaad7b4a",
+      "sha256": "f483b058511a5b667e9a95f2291b7c18b1d968689d7c079d13b3ffec4ff62f04"
     },
     {
       "indexable": true,
@@ -1020,6 +1425,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-ed9b740ae5ba4f58",
       "sha256": "d24c36847ad182bddbe286aab3af3409ce235b3d895676bf08effef1ddc3f1c9"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-ee11a280881f6405",
+      "sha256": "66c544d61449e0acfa391e6c95c1ea3591a3135cd3e8c8871067bb2346e319ff"
     },
     {
       "indexable": true,
@@ -1043,13 +1453,33 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-f05fc64dd34a1789",
+      "sha256": "6757657bbf4906368564cfe378f70d521d41d12587b8e0df6759afd836798f37"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-f065b02bae7a282c",
       "sha256": "17693c9f466e2775eaa20246d9a5ec47358167519747e2f5caf61aa0a9c9db51"
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-f0698e1ce73cdcbd",
+      "sha256": "115c07659aadc5ea690b0c2deba45b520d78f4ecfa437c130d9c6d4df3829843"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-f069b25afbb5eb4c",
       "sha256": "8d009edc2c8a43b5f3c3ff41e1f0f93e8f23610584f7d96608045b4290aed738"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-f0bd1df2d1d321cf",
+      "sha256": "d2ef950d9e9d42fbe0b36138bd9b00727145a857c7a2b23ee6059a82d95bec38"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-f0d700079942932f",
+      "sha256": "e8fbe4ef88f89c2fa89d5de1328fa82cc912fdbea6f8b3cac23393b0aa9563dc"
     },
     {
       "indexable": true,
@@ -1065,6 +1495,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-f2ea6ebc3933476f",
       "sha256": "12e3ac594df32116d22f2b315118eb7eb9fb1d086748dc8658dac479ad2cb013"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-f43858d2c0e06c73",
+      "sha256": "c1eab494d74fc14644fc5b2d20dbf849c2de0ba8ff5d71bf73677101700aa50c"
     },
     {
       "indexable": true,
@@ -1090,6 +1525,16 @@
       "indexable": true,
       "path": "ma-news/2026/vc-f80dbc4eb4c1a04d",
       "sha256": "89354b657acf329f6b47ae4bc67f9b63f1f6606176fc1b62f7dbe00f988ca1f3"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-f863541d02327977",
+      "sha256": "c001c05c13d8104925b87afeab8fa785b4da9c02e7eeedc2b7774f70faaca55e"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-fab070ac20a55651",
+      "sha256": "e9fe2dc3f711e14606667309b2832c55a36c622aebe9d5af062ddd4c4a30218f"
     },
     {
       "indexable": true,
