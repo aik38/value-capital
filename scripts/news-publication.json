@@ -9,7 +9,7 @@
     {
       "indexable": true,
       "path": "ma-news",
-      "sha256": "c6ba36ef9d1501c704a00a56d2dee0a56a77454af2093034e122f11fe86055ff"
+      "sha256": "b6f8e571035cdc793dd3b3467cbe9f55fae2512a40cce92a9593bc11fdf79ff0"
     },
     {
       "indexable": true,
@@ -268,6 +268,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-2641368cb42ac93b",
+      "sha256": "6982a68e194dadf5d9ba19d5f5fb17a22f26890b6a9f4542fab0883c7a5bce2e"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-298ad2b42e9c4b58",
       "sha256": "e1f2047f2d003319fbe48cd59e1152368488331550879b30642c7d82393be384"
     },
@@ -285,6 +290,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-2ba8b2d80994be21",
       "sha256": "06e76be0ddf2a518c918cd1f25ddc36ae8d439f2bdca31aff527b2bfe5506ff2"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-2c95c5f2a773c96c",
+      "sha256": "5b495635f2716361d282ee01a1b2128669c50fc889dacb490a2a3649a0c1c076"
     },
     {
       "indexable": true,
@@ -320,6 +330,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-30af9a6cf243af65",
       "sha256": "187fde0c7424bd5b20414ef3499fb9f43c54d6d176b66c81f2695b7c80dd8b10"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-3510d66b5cf95541",
+      "sha256": "d42ec2c91c2349c40b9c9e09e323057b4498b4930ae64d13b6e84e7865915e12"
     },
     {
       "indexable": false,
@@ -648,6 +663,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-6ce45b1187b8c6b5",
+      "sha256": "4faaf109c29a6636d881b2045b9610b37a854f938a604e541e7f1c43cd173653"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-6d75132666f5d576",
       "sha256": "a571e98df24b38db7a4f1bb594db67cefa0b25a10d3df208832991058ea58a15"
     },
@@ -728,6 +748,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-7897ee5c35f802e6",
+      "sha256": "c51e667108bfb7604b586ef7d59c457b7e2c8d621513004242974fa922152173"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-794118bfe1930acf",
       "sha256": "a1c4089159d86d4b2f29a215295c0c458c7849c5d834fde74c27e85ff2b7ad01"
     },
@@ -745,6 +770,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-7d61b73b6433d9ec",
       "sha256": "45b956c5533236e3eca4229ae5f78fd7da3ba4b548f58f4d44afb92d321d8874"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-7d8e25854a255e38",
+      "sha256": "27c37164dd547096dd5b13787421eea1c33d735fcb0ed90f80770d11b11fd21d"
     },
     {
       "indexable": true,
@@ -845,6 +875,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-927cb7e7a137b8a5",
       "sha256": "c1af5df91b759467b071d6b209c9dc0586ab662daf1cbd00372bda4b5ea722ed"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-952460239463d9e8",
+      "sha256": "1bf5421c79bc892206752805b9de77b90a9abbbe8fea6d10f25303fda6f85361"
     },
     {
       "indexable": true,
@@ -1063,6 +1098,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-b46182c1a9494010",
+      "sha256": "2ca6f5b1d573349ceca0bc00bf10d20fa352265cdd5eb025966b1a66c8396416"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-b51ceb5e7ed4e1e2",
       "sha256": "783d129eee6c8d31805200fd9dc2de77d8e8d3f5c527295cf91b7d0cacc6e547"
     },
@@ -1238,6 +1278,11 @@
     },
     {
       "indexable": true,
+      "path": "ma-news/2026/vc-cc36746ba16e2d7c",
+      "sha256": "74d96689c59a73fc3319418267445f5fd4617120b4266da192995dd9a9d756d6"
+    },
+    {
+      "indexable": true,
       "path": "ma-news/2026/vc-cd038e9a1919615a",
       "sha256": "5f906747ecadc5a15577d85f1d18d578915c435c6a3362d914d3390397710d94"
     },
@@ -1370,6 +1415,11 @@
       "indexable": true,
       "path": "ma-news/2026/vc-e2dfbed3071f0fd0",
       "sha256": "50f5b3544f96b902d943c742b5f66230d0d09aa33d5c7907f46a0b49b5c28773"
+    },
+    {
+      "indexable": true,
+      "path": "ma-news/2026/vc-e31d8bc600a5cc61",
+      "sha256": "0dc312df76d93c99096083987c382aafb47fda56376bd9b88eba054d55f6c8c5"
     },
     {
       "indexable": true,
