@@ -4,8 +4,8 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # Once daily at 12:47 JST (03:47 UTC), after the M&A news primary and fallback runs.
-    - cron: '47 3 * * *'
+    # Once weekly on Sunday at 12:47 JST (03:47 UTC).
+    - cron: '47 3 * * 0'
 permissions:
   contents: read
   pages: write
